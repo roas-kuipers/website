@@ -2,13 +2,13 @@
 
 :root {
   /* Fonts: the names must match the embed code in index.html */
-  --font-heading: "Fraunces", serif;
+  --font-heading: "Inconsolata", monospace;
   --font-body: "Inter", sans-serif;
 
   /* Colors: one background, one text color, one accent */
-  --bg: #fbf8f3;
-  --text: #1c1c1c;
-  --accent: #c8421f;
+  --bg: #F7F1E1;
+  --text: #3D7A8A;
+  --accent: #E07A5F;
 
   /* Type */
   --size-base: 1.125rem;
