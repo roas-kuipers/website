@@ -1,6 +1,6 @@
 /* STEP 3: DESIGN. Change the variables first, then look at the page. */
 
-:root { 
+:root {  
   /* Fonts: the names must match the embed code in index.html */
   --font-heading: "Inconsolata", monospace;
   --font-body: "Inter", sans-serif;
