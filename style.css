@@ -6,8 +6,8 @@
   --font-body: "Inter", sans-serif;
 
   /* Colors: one background, one text color, one accent */
-  --bg: #F4D35E;
-  --text: #3D7A8A;
+  --bg: #3D7A8A;
+  --text: #F4D35E;
   --accent: #E07A5F;
 
   /* Type */
