@@ -24,6 +24,11 @@
 
 * { box-sizing: border-box; }
 
+::selection {
+  background: var(--text);
+  color: var(--bg);
+}
+
 body {
   margin: 0;
   background: var(--bg);
@@ -48,7 +53,14 @@ header > *, main > *, footer > * {
 }
 
 header { padding-top: 4rem; padding-bottom: 1rem; }
-footer { padding-top: 3rem; padding-bottom: 3rem; font-size: 0.9rem; }
+
+footer {
+  padding-top: 2rem;
+  margin-top: 3rem;
+  padding-bottom: 3rem;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(207, 105, 119, 0.25);
+}
 
 /* Headings */
 h1, h2 {
@@ -73,7 +85,19 @@ h2 {
 .lead { font-size: 1.35rem; margin: 0; }
 
 p { max-width: 65ch; margin: 0 0 1rem; }
-a { color: var(--accent); }
+
+a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--text);
+}
+
 img { max-width: 100%; height: auto; }
 
 /* CV: dates in a narrow column, text in a wide one */
