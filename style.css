@@ -8,7 +8,7 @@
   /* Colors: one background, one text color, one accent */
   --bg: #F0EEE4;
   --text: #CF6977;
-  --accent: #81951c;
+  --accent: #C1DB3C;
 
   /* Type */
   --size-base: 1.125rem;
@@ -58,7 +58,8 @@ h1, h2 {
 
 h1 { 
   font-size: 3.5rem; 
-  margin: 0 0 0.5rem; 
+  line-height: 1.2;
+  margin: 0 0 0.85rem; 
   text-transform: lowercase; 
 }
 
