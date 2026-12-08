@@ -55,10 +55,14 @@ header > *, main > *, footer > * {
 header { padding-top: 4rem; padding-bottom: 1rem; }
 
 footer {
-  padding-top: 2rem;
   margin-top: 3rem;
   padding-bottom: 3rem;
   font-size: 0.9rem;
+}
+
+footer p {
+  max-width: none;
+  padding-top: 2rem;
   border-top: 1px solid rgba(207, 105, 119, 0.25);
 }
 
